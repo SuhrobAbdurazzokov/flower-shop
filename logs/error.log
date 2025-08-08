@@ -1,0 +1,19 @@
+{"level":"error","message":"500 fields is not defined","timestamp":"08/08/2025, 17:07:52"}
+{"level":"error","message":"500 Delivery validation failed: address: Path `address` is required.","timestamp":"08/08/2025, 18:46:02"}
+{"level":"error","message":"500 Delivery validation failed: address: Path `address` is required.","timestamp":"08/08/2025, 18:46:18"}
+{"level":"error","message":"500 Delivery validation failed: address: Path `address` is required.","timestamp":"08/08/2025, 18:46:26"}
+{"level":"error","message":"500 Delivery validation failed: address: Path `address` is required.","timestamp":"08/08/2025, 18:47:04"}
+{"level":"error","message":"500 Delivery validation failed: address: Path `address` is required.","timestamp":"08/08/2025, 18:47:08"}
+{"level":"error","message":"500 Delivery validation failed: address: Path `address` is required.","timestamp":"08/08/2025, 18:47:13"}
+{"level":"error","message":"500 Delivery validation failed: address: Path `address` is required.","timestamp":"08/08/2025, 18:47:50"}
+{"level":"error","message":"500 Delivery validation failed: address: Path `address` is required.","timestamp":"08/08/2025, 18:48:31"}
+{"level":"error","message":"500 Delivery validation failed: address: Path `address` is required.","timestamp":"08/08/2025, 18:49:04"}
+{"level":"error","message":"500 Payment validation failed: status: `` is not a valid enum value for path `status`.","timestamp":"08/08/2025, 19:03:25"}
+{"level":"error","message":"500 Payment validation failed: status: `tolandi` is not a valid enum value for path `status`.","timestamp":"08/08/2025, 19:03:32"}
+{"level":"error","message":"500 Joi.string(...).required(...).unique is not a function","timestamp":"08/08/2025, 21:30:24"}
+{"level":"error","message":"500 Joi.string(...).required(...).unique is not a function","timestamp":"08/08/2025, 21:31:31"}
+{"level":"error","message":"500 Joi.string(...).required(...).unique is not a function","timestamp":"08/08/2025, 21:31:38"}
+{"level":"error","message":"500 Admin validation failed: hashedPassword: Path `hashedPassword` is required.","timestamp":"08/08/2025, 21:32:06"}
+{"level":"error","message":"500 AppError is not defined","timestamp":"08/08/2025, 21:32:55"}
+{"level":"error","message":"500 AppError is not defined","timestamp":"08/08/2025, 21:34:21"}
+{"level":"error","message":"500 AppError is not defined","timestamp":"08/08/2025, 21:34:48"}
